@@ -2,6 +2,12 @@
 
 Only the newest version is published, on the [releases page](../../releases/latest). Update by running the installer again.
 
+## [0.1.1] - 2026-12-14
+
+### Changed
+- Updated multi-resolution Windows application icon (`icons/icon.ico`) and Tauri bundle icon configuration.
+- Rebuilt all platform binaries (macOS, Windows, Linux).
+
 ## [0.1.0] - 2026-12-07
 
 ### Added

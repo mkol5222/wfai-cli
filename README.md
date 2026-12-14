@@ -13,7 +13,7 @@ wfai-cli ui                  # browse ./exported: tables, charts, cross-filterin
 
 ## Install
 
-Installs the release pinned in the script (currently **v0.1.0**), verified against `SHA256SUMS`.
+Installs the release pinned in the script (currently **v0.1.1**), verified against `SHA256SUMS`.
 
 ### macOS & Linux
 

@@ -8,7 +8,7 @@ $ErrorActionPreference = "Stop"
 
 $Repo = "mkol5222/wfai-cli"
 $Bin = "wfai-cli"
-$Version = if ($env:WFAI_CLI_VERSION) { $env:WFAI_CLI_VERSION } else { "v0.1.0" }
+$Version = if ($env:WFAI_CLI_VERSION) { $env:WFAI_CLI_VERSION } else { "v0.1.1" }
 $BaseUrl = "https://github.com/$Repo/releases/download/$Version"
 $InstallDir = if ($env:INSTALL_DIR) { $env:INSTALL_DIR } else { Join-Path $env:LOCALAPPDATA $Bin }
 

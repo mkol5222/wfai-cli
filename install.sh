@@ -7,7 +7,7 @@ set -euo pipefail
 
 REPO="mkol5222/wfai-cli"
 BIN="wfai-cli"
-VERSION="${WFAI_CLI_VERSION:-v0.1.0}"
+VERSION="${WFAI_CLI_VERSION:-v0.1.1}"
 INSTALL_DIR="${INSTALL_DIR:-$HOME/.local/bin}"
 BASE_URL="https://github.com/${REPO}/releases/download/${VERSION}"
 
